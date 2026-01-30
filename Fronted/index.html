@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas FullStack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 Dev Tasks</h1>
+    </header>
+
+    <main class="container">
+        <section class="card form-section">
+            <h2>Nueva Tarea</h2>
+            <form id="taskForm">
+                <input type="text" id="titulo" placeholder="Ej: Aprender Mongo..." required>
+                
+                <select id="tecnologia">
+                    <option value="Javascript">Javascript</option>
+                    <option value="Node.js">Node.js</option>
+                    <option value="HTML/CSS">HTML/CSS</option>
+                    <option value="MongoDB">MongoDB</option>
+                </select>
+
+                <button type="submit" class="btn-primary">Guardar Tarea</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Mis Tareas</h2>
+            <div id="tasksContainer" class="grid-tasks">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
